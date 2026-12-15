@@ -26,24 +26,28 @@ const movies = [{
     name: "Interstellar",
     image:"",
     rating: 8.7,
+    language : "English",
     year: 2014
 },
 {
  name: "The Dark Knight",
  image: "",
  rating: 9.0,
+ language : " English",
  year: 2008
 },
 {
     name: "Dangal",
     image: "",
     rating: 8.3,
+    language: " Hindi",
     year: 2016
 },
 {
     name: "Avatar",
     image: "",
     rating: 7.9,
+    language: "English",
     year: 2009
 }];
 //creating an outer div
@@ -54,6 +58,7 @@ const pic= document.createElement("div");
 pic.classList.add("picture");
 // creatiing image tag 
 const image = document.createElement("img");
+image.src = movies.image;
 // appending image tag
 pic.appendChild("image");
 // creating h3 heading
@@ -63,8 +68,11 @@ const  div = document.createElement("div");
 div.classList.add("spans");
 //creating spans
 const span1 = document.createElement("span");
+span1.textContent = movies.rating;
 const span2 = document.createElement("span");
+span2.textContent = movies.language;
 const span3 = document.createElement("span");
+span3.textContent = movies.year;
 // appending spans
 div.appendChild("span1");
 div.appendChild("span2");
@@ -75,6 +83,7 @@ sheild.appendChild("pic");
 sheild.appendChild("heading3");
 sheild.appendChild(" div");
  card.appendChild("sheild");
+     
 }
 
 
