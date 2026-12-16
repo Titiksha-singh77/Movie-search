@@ -46,7 +46,78 @@ const movies = [{
     rating: 7.9,
     language: "English",
     year: 2009
-}];
+},
+{
+    name: "Jawan",
+    image: "https://image.tmdb.org/t/p/w500/jFt1gS4BGHlK8xt76Y81Alp4dbt.jpg",
+    rating: 7.0,
+    language: "Hindi",
+    year: 2023
+},
+{
+    name: "3 Idiots",
+    image: "https://image.tmdb.org/t/p/w500/66A9MqXOyVFCssoloscw79z8Tew.jpg",
+    rating: 8.4,
+    language: "Hindi",
+    year: 2009
+},
+{
+    name: "Avengers: Endgame",
+    image: "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    rating: 8.4,
+    language: "English",
+    year: 2019
+},
+{
+    name: "Titanic",
+    image: "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    rating: 7.9,
+    language: "English",
+    year: 1997
+},
+{
+    name: "The Lion King",
+    image: "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+    rating: 8.5,
+    language: "English",
+    year: 1994
+},
+{
+    name: "Pathaan",
+    image: "https://image.tmdb.org/t/p/w500/arf00BkwvXo0CFKbaD9OpqdE4Nu.jpg",
+    rating: 5.8,
+    language: "Hindi",
+    year: 2023
+},
+{
+    name: "Joker",
+    image: "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+    rating: 8.4,
+    language: "English",
+    year: 2019
+},
+{
+    name: "Frozen",
+    image: "https://image.tmdb.org/t/p/w500/kgwjIb2JDHRhNk13lmSxiClFjVk.jpg",
+    rating: 7.4,
+    language: "English",
+    year: 2013
+},
+{
+    name: "PK",
+    image: "",
+    rating: 8.1,
+    language: "Hindi",
+    year: 2014
+},
+{
+    name: "Spider-Man: No Way Home",
+    image: "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+    rating: 8.2,
+    language: "English",
+    year: 2021
+}
+];
 
 let choosed = movies.filter(function ( move){
   
