@@ -105,7 +105,7 @@ const movies = [{
 },
 {
     name: "PK",
-    image: "",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwD4Nz1vE_NJ-0zlsYyuzui0w9K7bHSChOPhf3LlMSQA&s=10",
     rating: 8.1,
     language: "Hindi",
     year: 2014
